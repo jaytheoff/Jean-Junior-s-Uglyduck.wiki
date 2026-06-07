@@ -1,1 +1,6 @@
-Welcome to the uglyduck wiki!, Here I'll add everything that needs to be finished!
+Welcome to the:
+# Jean Junior's **Ugly-duck** Wiki page
+
+***
+
+
