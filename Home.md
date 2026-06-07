@@ -5,7 +5,6 @@ Welcome to the:
 ***
 
 (Also Please check the Discord Community!)
-<img width="120" height="120" alt="Discord-Symbol" src="https://github.com/user-attachments/assets/cb84c6c5-47c1-4b79-b253-e636a80279d5" />
 [Discord Link](https://discord.gg/tMSxHxXz43)
 
 
