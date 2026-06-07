@@ -1,8 +1,8 @@
 # So What's this game about?
 ***
-This Wiki page will** explain the story of the game.**
+This Wiki page will **explain the story of the game.**
 
-**The main of premise of the entire is **
+**The main of premise of the entire is**
 
 You play as an ugly duck who despite being the complete opposite of his rival:
 
